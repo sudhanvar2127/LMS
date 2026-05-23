@@ -43,7 +43,7 @@ const Navbar = () => {
   return (
     <div className={`flex items-center justify-between px-4 sm:px-10 md:px-14 lg:px-36 border-b border-gray-500 py-4 ${isCoursesListPage ? 'bg-white' : 'bg-cyan-100/70'}`}>
       <Link to="/">
-        <h1 className="w-36 cursor-pointer">Learning Management System</h1>
+        <h1 className="w-50 font-bold cursor-pointer">Learning Management System</h1>
       </Link>
       <div className="md:flex hidden items-center gap-5 text-gray-500">
         <div className="flex items-center gap-5">
